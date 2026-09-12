@@ -3,8 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jay Lin - Personal Digital Space | Telecom Freshman & AI Explorer</title>
+    <title>林子杰 Jay Lin · 个人数字空间</title>
     <meta name="description" content="林子杰(Jay Lin)的个人数字空间。广雅中学毕业，现汕大通信工程26级新生。热爱AI、半马与有氧运动，建这个主页只为结识气味相投的同龄人和前辈大佬。">
+    <!-- 分享预览卡片（微信 / QQ / Twitter 转发）：og:image 必须是绝对地址，且微信只认 jpg/png -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="林子杰 Jay Lin 的个人数字空间">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:url" content="https://pekka-archer.github.io/">
+    <meta property="og:title" content="林子杰 Jay Lin · 用 AI 做东西的探索者">
+    <meta property="og:description" content="汕大通信工程 26 级新生。会拿 AI 做 PPT、网站、音乐和小游戏，攒了 28 张认证。建这个主页只为结识气味相投的同龄人和前辈大佬。">
+    <meta property="og:image" content="https://pekka-archer.github.io/share-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="林子杰 Jay Lin · 汕大通信工程 26 级">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="林子杰 Jay Lin · 用 AI 做东西的探索者">
+    <meta name="twitter:description" content="汕大通信工程 26 级新生。会拿 AI 做 PPT、网站、音乐和小游戏，攒了 28 张认证。">
+    <meta name="twitter:image" content="https://pekka-archer.github.io/share-card.jpg">
+    <link rel="canonical" href="https://pekka-archer.github.io/">
     <!-- 内联 SVG favicon：避免浏览器自动请求 /favicon.ico 产生 404 控制台报错（本站无 favicon 文件） -->
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Ctext x='32' y='46' font-family='Segoe UI,Arial,sans-serif' font-size='38' font-weight='700' fill='%2300f0ff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">    
     <!-- 引入 GSAP 核心库与 ScrollTrigger -->
@@ -813,7 +829,7 @@
             basics: {
                 contacts: [
                     { type: 'phone', value: '13825151120', icon: '<path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM19 12h2a9 9 0 0 0-9-9v2c3.87 0 7 3.13 7 7zm-4 0h2c0-2.76-2.24-5-5-5v2c1.66 0 3 1.34 3 3z"/>' },
-                    { type: 'email', value: ['lin071120', 'qq.com'], display: 'lin071120@qq.com', action: 'copy', icon: '<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>' },
+                    { type: 'email', value: ['lin071120', 'qq.com'], action: 'copy', icon: '<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>' },
                     { type: 'wechat', value: 'Jack-lin071120', action: 'copy', icon: '<path d="M8.2 12.1c-.4 0-.7-.2-.7-.5 0-.3.3-.5.7-.5.4 0 .7.2.7.5 0 .3-.3.5-.7.5zm5.7 0c-.4 0-.7-.2-.7-.5 0-.3.3-.5.7-.5.4 0 .7.2.7.5 0 .3-.3.5-.7.5zm7.1-1.3c0-2.8-2.7-5-6-5-3.3 0-6 2.2-6 5 0 2.8 2.7 5 6 5 1 0 1.9-.2 2.7-.6l2.3 1.1-.6-2.1c1-1 1.6-2.1 1.6-3.4zm-14.8-1c0-3.3 3.2-5.9 7.1-5.9 3.9 0 7.1 2.6 7.1 5.9 0 .4 0 .9-.2 1.3-1.1-1.4-2.8-2.3-4.8-2.3-3.9 0-7.1 2.6-7.1 5.9 0 1.2.4 2.3 1.1 3.2-.5 1.5-.7 1.8-.7 1.8l1.7-.8c.7.3 1.5.4 2.2.4 0 .1 0 .2 0 .2 0 3.3-3.2 5.9-7.1 5.9S1 18.2 1 14.9c0-1.7.9-3.2 2.3-4.4l-.8-2.6 3 1.5c1.1-.5 2.3-.7 3.6-.7-.1-.4-.2-.8-.2-1.2z"/>' },
                     { type: 'github', value: 'Pekka-archer', link: 'https://github.com/Pekka-archer', icon: '<path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>'}
                 ]
@@ -898,7 +914,7 @@
             const container = document.getElementById('contact-container');
             container.innerHTML = resume.basics.contacts.map(c => {
                 if (c.action === 'copy' && c.type === 'email') {
-                    return `<button class="contact-item" onclick="copyToClipboard('${c.value.join('@')}', 'EMAIL COPIED')" title="复制邮箱"><svg viewBox="0 0 24 24">${c.icon}</svg> ${c.display}</button>`;
+                    return `<button class="contact-item" onclick="copyToClipboard('${c.value.join('@')}', 'EMAIL COPIED')" title="复制邮箱"><svg viewBox="0 0 24 24">${c.icon}</svg> EMAIL</button>`;
                 } else if (c.link) {
                     return `<a href="${c.link}" target="_blank" class="contact-item"><svg viewBox="0 0 24 24">${c.icon}</svg> ${c.type}</a>`;
                 } else {
